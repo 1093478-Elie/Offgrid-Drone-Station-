@@ -494,15 +494,11 @@ The pictures are in Appendix F of the report: components used in the prototype, 
 
 ## Presentation 1
 
-Presentation slides link: [Presentation 1 (PPTX)](presentations/Presentation_1.pptx)
-
-Video Link: To be updated.
+Presentation slides link:  [Presentation 1](Presentation_1.pptx)
 
 ## Presentation 2
 
-Presentation slides link: [Presentation 2 (PPTX)](presentations/Presentation_2.pptx)
-
-Video Link: To be updated.
+Presentation slides link: [Solar Tracker Presentation](solar_tracker_compact_with_images%20(1).pptx)
 
 ## Bibliography
 
