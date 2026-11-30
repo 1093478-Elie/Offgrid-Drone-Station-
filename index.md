@@ -154,7 +154,7 @@ Ratings run from 1 (poor) to 5 (excellent). The weighted score is rating x weigh
 **Selected: Concept B.** It scores 88/100, four points ahead of Concept A. It gives a feedback loop on each axis and can be built with small position servos. Concept C also covers both axes, but its drivers and extra current are a drawback for a 4 W panel pair. Concept D is kept as the fixed control for the energy comparison.
 
 ## System Design
-<img width="1127" height="740" alt="12aa58ae-4c10-4d4c-8165-4be6244fbec2" src="https://github.com/user-attachments/assets/ab68b49b-a6e2-4f0c-9406-19529d804254" />
+<img width="258" height="248" alt="image" src="https://github.com/user-attachments/assets/8792949d-c18c-4b4e-97e9-f3053f502e4f" />
 
 ### System overview
 
