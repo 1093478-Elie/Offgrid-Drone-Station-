@@ -490,7 +490,9 @@ Team observations, actions and outcomes.
 
 ### Appendix F: Additional Design Pictures
 
-The pictures are in Appendix F of the report: components used in the prototype, solar panel and LDR location, a second view of the components (breadboard, Arduino, jumper wires, batteries, step-down converter), the Arduino and 7.4 V lithium-ion batteries, a top view of the prototype showing the LDRs and solar panels, and the relay, push button and step-down converter.
+The pictures are in Appendix F of the report: <img width="514" height="685" alt="image" src="https://github.com/user-attachments/assets/9485a41a-ae2c-4edd-b4f2-db56d577f766" />
+
+Top view of the prototype
 
 ## Presentation 1
 
