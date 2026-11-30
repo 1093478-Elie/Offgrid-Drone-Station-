@@ -153,7 +153,18 @@ Ratings run from 1 (poor) to 5 (excellent). The weighted score is rating x weigh
 **Selected: Concept B.** It scores 88/100, four points ahead of Concept A. It gives a feedback loop on each axis and can be built with small position servos. Concept C also covers both axes, but its drivers and extra current are a drawback for a 4 W panel pair. Concept D is kept as the fixed control for the energy comparison.
 
 ## System Design
-<img width="258" height="248" alt="image" src="https://github.com/user-attachments/assets/8792949d-c18c-4b4e-97e9-f3053f502e4f" />
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/8792949d-c18c-4b4e-97e9-f3053f502e4f"
+    alt="Solar tracker system design"
+    width="550"
+  />
+</p>
+
+<p align="center">
+  <em>Figure 3-1. Overall system design of the dual-axis solar tracker, showing the main components and their connections.</em>
+</p>
 
 ### System overview
 
