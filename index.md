@@ -1,47 +1,33 @@
+
 ---
-title: Dual-Axis Solar Tracker for an Off-Grid Drone Station
+Title: Off-Grid Solar Power System for Desert Environments
 ---
 
 # Home
 
-### Team Members
+### Team Members:
 * Abdullah Alhebshi ID: 1094916
 * Mohammad Awab ID: 1094731
 * Yunes Hussein ID: 1089060
 * Elie Farah ID: 1093478
 
-## Contents
-
-- [Project Overview](#project-overview)
-- [Research Question](#research-question)
-- [Project Status](#project-status)
-- [Introduction](#introduction)
-- [Background Research](#background-research)
-- [Background and Literature](#background-and-literature)
-- [Updated Specifications](#updated-specifications)
-- [Concept Selection](#concept-selection)
-- [System Design](#system-design)
-- [Solar Tracker Design](#solar-tracker-design)
-- [Arduino Code](#arduino-code)
-- [Engineering Calculations](#engineering-calculations)
-- [Design Optimization](#design-optimization)
-- [Design & Manufacturing](#design--manufacturing)
-- [Testing and Experimental Validation](#testing-and-experimental-validation)
-- [Conclusion](#conclusion)
-- [Appendices](#appendices)
-- [Presentation 1](#presentation-1)
-- [Presentation 2](#presentation-2)
-- [Bibliography](#bibliography)
-
 ## Project Overview
 
-This project is a scaled prototype of the solar backup supply for our Capstone 1 off-grid drone station. A dual-axis solar tracker follows the brightest light and charges a 2S lithium-ion battery, and its energy is compared with the same panels held at a fixed tilt.
+This project is a scaled prototype of the solar backup supply for our Capstone 1 off-grid drone station. A dual-axis solar tracker follows the brightest light and charges a 2S lithium-ion battery. Four light-dependent resistors (LDRs) in a shaded sensor head show which side of the panels gets more light. An Arduino UNO moves two SG90 servos, one for azimuth and one for elevation, until the light is balanced. Two 6 V, 2 W panels (4 W in total) feed a TP5100 charger, and an XL4015 converter supplies the 5 V rail for the electronics. The tracker is compared with the same panels held at a fixed tilt.
 
 ### Abstract
 
 This project compares a dual-axis solar tracker with a fixed panel for a small drone-station backup supply. Four light sensors guide two servos, and two 2 W panels feed a charger for a 7.4 V battery. The dual-axis servo design scored 88/100 in the team’s concept comparison. A clear-sky model at 25° fixed tilt predicts 36.8% more incident direct sunlight with tracking. In a separate bench check, the controller read 7.522 V against 7.510 V on a multimeter, within the ±0.05 V target at that point. The model and the voltage check do not establish an energy gain at the battery. The ten tracking and ten fixed-panel energy records remain unavailable.
 
-### Team roles
+### Introduction
+
+The Capstone 1 drone hub needs backup power if the grid or generator goes offline. This project focuses on the solar tracker that charges the backup battery. As the sun moves, a fixed panel receives its direct beam at a changing angle. Moving the panel can collect more sunlight, but also draws energy from the system. The comparison therefore uses net energy delivered to the battery.
+
+**Objective.** The aim is to compare a dual-axis tracker with the same panels at fixed tilt and to check the motion, charging and cost targets for a scaled prototype.
+
+**Scope.** The prototype uses low-voltage DC. The one-day autonomy target applies to the scaled design. The full-size hub has a separate 36-hour backup target. Testing covers charging a battery or supplying a dummy load. The instructor approved the change of project topic.
+
+### Team Roles
 
 | Name | Role |
 |---|---|
@@ -50,7 +36,7 @@ This project compares a dual-axis solar tracker with a fixed panel for a small d
 | Yunes Hussein | Contributed to the design, building and testing of the solar tracker prototype and to writing the report. |
 | Elie Farah | Contributed to the design, building and testing of the solar tracker prototype and to writing the report. |
 
-### AI tool use
+### AI Tool Use
 
 | AI tool | AI use log |
 |---|---|
@@ -80,18 +66,6 @@ Does a dual-axis LDR solar tracker deliver more net energy to a 2S lithium-ion b
 
 **Overall: 10 of 12 work packages done, 1 in progress, 1 not completed.** The tracker moves on both axes and the battery voltage reading agrees with a multimeter. The tracker-versus-fixed energy comparison and the solar charging check are still open.
 
-## Introduction
-
-The Capstone 1 drone hub needs backup power if the grid or generator goes offline. This project focuses on the solar tracker that charges the backup battery. As the sun moves, a fixed panel receives its direct beam at a changing angle. Moving the panel can collect more sunlight, but also draws energy from the system. The comparison therefore uses net energy delivered to the battery.
-
-### Objective
-
-The aim is to compare a dual-axis tracker with the same panels at fixed tilt and to check the motion, charging and cost targets for a scaled prototype.
-
-### Scope
-
-The prototype uses low-voltage DC. The one-day autonomy target applies to the scaled design. The full-size hub has a separate 36-hour backup target. Testing covers charging a battery or supplying a dummy load. The instructor approved the change of project topic.
-
 ## Background Research
 
 ### YouTube Video 1
@@ -106,7 +80,7 @@ The prototype uses low-voltage DC. The one-day autonomy target applies to the sc
 
 [Dual Axis Solar Tracker System With Battery Charging](https://simplecircuitslol.blogspot.com/2025/11/dual-axis-solar-tracker-system-with.html)
 
-## Background and Literature
+### Background and Literature
 
 At noon a fixed panel may face the Sun almost squarely. A few hours later the Sun has moved, so the same panel catches the beam at an angle. How much does that matter? If the beam intensity stays the same, the direct irradiance on the panel varies with cos θ. Here θ is measured from a line perpendicular to the panel. At 60°, cos θ is 0.5, so the panel receives half the direct irradiance it would receive head-on. A tracker can reduce that loss by turning the panel during the day (Mousazadeh et al., 2009).
 
@@ -115,6 +89,15 @@ Our single-axis concept follows the Sun from east to west. Its tilt stays fixed.
 The battery label gives a nominal voltage of 7.4 V. Its charging limit comes from the two cells in series. Each cell is rated for 4.2 V at full charge, giving 2 × 4.2 V = 8.4 V for the pack. During normal charging the TP5100 first holds the current steady while the voltage rises. Reaching 8.4 V changes what the charger controls. It now holds the pack at that voltage while the current tapers down to the termination threshold. A voltmeter showing 8.4 V on its own therefore cannot tell us whether charging has finished. Since the TP5100 is a buck charger, the panel voltage under load must also give it enough headroom and stay within its input rating (NanJing Top Power ASIC Corp., n.d.).
 
 **Hypothesis.** With the same panels, charger, lighting, and starting battery state of charge, the dual-axis LDR tracker will deliver more energy (Wh) to the 2S battery over the same test period than the panels held at a fixed 23° tilt.
+
+## Technical Sources
+
+- Mousazadeh et al. (2009), A review of principle and sun-tracking methods for maximizing solar systems output, Renewable and Sustainable Energy Reviews 13. Source for why and how trackers gain energy.
+- Lee et al. (2009), Sun Tracking Systems: A Review, Sensors 9. Source for sensor-based and time-based tracking controllers.
+- Meinel and Meinel, Applied Solar Energy: An Introduction. Source for the clear-sky direct-beam relation.
+- Kasten and Young (1989), Revised optical air mass tables and approximation formula, Applied Optics 28. Source for the air-mass formula.
+- NOAA Global Monitoring Laboratory, NOAA Solar Calculator. Source for the sun-position equations.
+- TP5100 data sheet (NanJing Top Power ASIC Corp.). Source for the charger input range and charging stages.
 
 ## Updated Specifications
 
@@ -242,7 +225,7 @@ Serial commands allow manual control during testing. ON and OFF start and stop t
 
 The printed parts are the base plate, central support column, dual-axis gimbal and the mounting brackets. The CAD views of the sensor divider, servo mounting bracket and tilt mechanism are in Presentation 2 and in the report.
 
-## Arduino Code
+### Arduino Code
 
 The complete firmware, with the pin map, settings, serial commands and upload steps, is in the [README](README.md). The sketch is also saved as [firmware/solar_tracker.ino](firmware/solar_tracker.ino).
 
@@ -319,7 +302,7 @@ Actuator sizing. The early design set torque targets of 0.19 N·m for tilt and 0
 
 In weeks 3–4 the group filtered the LDRs and averaged the pack readings to reduce jitter. A 60-count dead band and three-reading confirmation reduced hunting. In weeks 4–5 they calibrated the ADC reference to 5.081 V, bringing the pack reading within 0.012 V of the multimeter. The relay was then held off at startup for isolated bench tests. Direction constants were added in weeks 5–6 after the first mount moved away from the light. Appendix E gives the team’s record; measured before-and-after jitter and settling times were unavailable.
 
-Problems found while building, and the changes made. The full log is in Appendix E.
+Problems found while building, and the changes made:
 
 | # | Problem observed | Change made | Result |
 |---|---|---|---|
@@ -425,7 +408,7 @@ Four safety checks. The team reports the protection board fitted, relay contacts
 | Unexpected motion / trapping | Mechanical clearance, software limits, supply switch. | Switch tested; isolation time unknown. |
 | Heat / wind / tip-over | Shade and ventilation, temperature monitoring, low wind. | Checks reported; no cutoff or wind readings. |
 
-## Conclusion
+### Conclusion
 
 Concept B ranked first, and the pack reading agreed with the multimeter within 0.012 V. The 25° clear-sky model predicts that the moving panels receive more direct sunlight, but the tracker also powers two servos. Its actual advantage at the battery remains unknown until the twenty trial energies are available. The torque check points to an immediate improvement: review the drive rating before relying on the mount under load. Recording servo energy alongside net battery energy would show where the extra sunlight goes.
 
@@ -531,5 +514,3 @@ Video Link: To be updated.
 6. Lee, C.-Y., Chou, P.-C., Chiang, C.-M., and Lin, C.-F. (2009). Sun Tracking Systems: A Review. *Sensors*, 9(5), 3875-3890.
 7. NanJing Top Power ASIC Corp. TP5100 (Rev. 2.4) data sheet.
 8. Video 1, Video 2 and the dual-axis tracker blog post listed under Background Research.
-
-
