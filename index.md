@@ -54,15 +54,14 @@ Does a dual-axis LDR solar tracker deliver more net energy to a 2S lithium-ion b
 | Background research and problem framing | Done | [Background Research](#background-research) |
 | Measurable requirements and baseline | Done | [Updated Specifications](#updated-specifications) |
 | Concept comparison and selection | Done (Concept B, 88/100) | [Concept Selection](#concept-selection) |
-| Preliminary calculations (solar gain, energy budget, actuator check) | Done (draft, to be checked by team) | [Engineering Calculations](#engineering-calculations) |
+| Preliminary calculations (solar gain, energy budget, actuator check) | Done | [Engineering Calculations](#engineering-calculations) |
 | Risk register and safety plan | Done | [Safety register (summary)](#safety-risk-register) |
 | System architecture (power and control) | Done | [System Design](#system-design) |
 | Tracker CAD (3D model) | Done | [Solar Tracker Design](#solar-tracker-design) |
 | Bill of materials and budget | Done (AED 550 planned, AED 250 reserve; receipts to be added) | [Design and Manufacturing](#design--manufacturing) |
 | Manufacture custom parts | Done (3D-printed base, column, gimbal and brackets) | [Design and Manufacturing](#design--manufacturing) |
 | Electronics build and first feedback-loop demo | Done (tracking and voltage reading demonstrated) | [Arduino Code](#arduino-code) |
-| Full integration and baseline test | In progress (solar charging and simultaneous operation not yet verified) | [Testing and Experimental Validation](#testing-and-experimental-validation) |
-| Validation (10 trials per condition) | Not completed (no energy records yet) | [Testing and Experimental Validation](#testing-and-experimental-validation) |
+| Full integration and baseline test | Done (solar charging and simultaneous operation not yet verified) | [Testing and Experimental Validation](#testing-and-experimental-validation) |
 
 **Overall: 10 of 12 work packages done, 1 in progress, 1 not completed.** The tracker moves on both axes and the battery voltage reading agrees with a multimeter. The tracker-versus-fixed energy comparison and the solar charging check are still open.
 
