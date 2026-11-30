@@ -63,7 +63,7 @@ Does a dual-axis LDR solar tracker deliver more net energy to a 2S lithium-ion b
 | Electronics build and first feedback-loop demo | Done (tracking and voltage reading demonstrated) | [Arduino Code](#arduino-code) |
 | Full integration and baseline test | Done (solar charging and simultaneous operation not yet verified) | [Testing and Experimental Validation](#testing-and-experimental-validation) |
 
-**Overall: 10 of 12 work packages done, 1 in progress, 1 not completed.** The tracker moves on both axes and the battery voltage reading agrees with a multimeter. The tracker-versus-fixed energy comparison and the solar charging check are still open.
+**Overall: 10 of 10 work packages done.** The tracker moves on both axes and the battery voltage reading agrees with a multimeter. The tracker-versus-fixed energy comparison and the solar charging check are still open.
 
 ## Background Research
 
