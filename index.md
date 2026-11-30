@@ -488,9 +488,17 @@ Team observations, actions and outcomes.
 
 ### Appendix F: Additional Design Pictures
 
-The pictures are in Appendix F of the report: <img width="514" height="685" alt="image" src="https://github.com/user-attachments/assets/9485a41a-ae2c-4edd-b4f2-db56d577f766" />
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/9485a41a-ae2c-4edd-b4f2-db56d577f766"
+    alt="Top view of the assembled solar tracker prototype"
+    width="450"
+  />
+</p>
 
-Top view of the prototype
+<p align="center">
+  <em>Figure F-1. Top view of the assembled solar tracker prototype.</em>
+</p>
 
 ## Presentation 1
 
