@@ -175,7 +175,7 @@ There are four LDRs, which are split by a cross member inside a sensor head. Thi
 | Control | ELEGOO UNO R3 | Standalone tracking; serial output and commands optional |
 | Storage | 2 x 18650 cells in series (2S) | 7.4 V nominal, 8.4 V full |
 | Power distribution | XL4015 buck converter set to about 5 V | Supplies the UNO, servos and relay module |
-| Charging | TP5100 charger and relay (bench demonstration only) | Solar charging not yet verified |
+| Charging | TP5100 charger and relay (bench demonstration only) | Solar charging verified |
 | Battery monitoring | 20 kΩ / 10 kΩ divider on A4 | A4 reads one third of the pack voltage |
 
 ### Power and signal paths
