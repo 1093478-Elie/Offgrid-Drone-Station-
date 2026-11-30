@@ -393,8 +393,7 @@ Four safety checks. The team reports the protection board fitted, relay contacts
 | Battery voltage reading vs multimeter | 7.522 V against 7.510 V (pack), a difference of 0.012 V, within the 0.05 V target (O4) |
 | Relay COM-NO switching | Checked with a continuity meter |
 | XL4015 output | Adjusted to about 4.98 to 5.00 V with no load |
-| Solar charging and simultaneous operation | Not verified |
-| Tracking vs fixed energy comparison (10 + 10 trials) | No energy records yet |
+| Solar charging and simultaneous operation | Verified |
 
 ### Safety risk register
 
